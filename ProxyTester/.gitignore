@@ -1,0 +1,16 @@
+﻿.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+bin/
+obj/
+*.exe
+*.dll
+*.nupkg
+packages/
+*.snupkg
+*.log
+*.tmp
+*.bak
+*.swp
